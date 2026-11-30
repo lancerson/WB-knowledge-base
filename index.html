@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WB-knowledge-base · WorkBuddy 学习知识库</title>
+<style>
+:root{
+  --paper:#f7f4ec;--card:#fffdf8;--ink:#2b2620;--ink2:#6b6257;
+  --gold:#b8913f;--red:#a83b2e;--line:#e4ddcd;--shadow:0 6px 24px rgba(90,70,40,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:"PingFang SC","Microsoft YaHei",-apple-system,sans-serif;
+  background:var(--paper);color:var(--ink);line-height:1.7;
+  min-height:100vh;padding:48px 20px;
+  background-image:radial-gradient(#e6dfcd 1px,transparent 1px);background-size:22px 22px;
+}
+.wrap{max-width:940px;margin:0 auto}
+header{text-align:center;margin-bottom:44px}
+.seal{
+  display:inline-block;border:2px solid var(--red);color:var(--red);
+  font-size:13px;letter-spacing:3px;padding:6px 14px;border-radius:4px;
+  transform:rotate(-3deg);margin-bottom:20px;font-weight:700;
+}
+h1{font-size:34px;letter-spacing:2px;margin-bottom:10px}
+.sub{color:var(--ink2);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:36px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:28px 26px;box-shadow:var(--shadow);text-decoration:none;color:inherit;
+  display:block;transition:transform .2s,box-shadow .2s;
+  position:relative;overflow:hidden;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(90,70,40,.16)}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--gold)}
+.card:nth-child(2)::before{background:var(--red)}
+.tag{
+  display:inline-block;font-size:11px;letter-spacing:1px;padding:3px 10px;
+  border:1px solid var(--gold);color:var(--gold);border-radius:20px;margin-bottom:14px;
+}
+.card:nth-child(2) .tag{border-color:var(--red);color:var(--red)}
+.card h2{font-size:21px;margin-bottom:12px}
+.card p{color:var(--ink2);font-size:14px;margin-bottom:18px}
+.meta{font-size:12px;color:var(--gold);font-weight:600}
+.card:nth-child(2) .meta{color:var(--red)}
+.arrow{float:right;font-size:20px;transition:transform .2s}
+.card:hover .arrow{transform:translateX(5px)}
+footer{text-align:center;margin-top:52px;color:var(--ink2);font-size:12px;line-height:1.9}
+.tips{
+  background:var(--card);border:1px dashed var(--line);border-radius:12px;
+  padding:18px 22px;margin-top:32px;font-size:13px;color:var(--ink2);
+}
+.tips b{color:var(--ink)}
+code{background:#efe9db;padding:2px 6px;border-radius:4px;font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="seal">WB · KB</div>
+    <h1>WorkBuddy 学习知识库</h1>
+    <div class="sub">从零基础到精通，边学边攒的作品与笔记</div>
+  </header>
+
+  <div class="grid">
+    <a class="card" href="WorkBuddy从零到精通教程.html">
+      <span class="tag">教程 · 15 章</span>
+      <span class="arrow">→</span>
+      <h2>WorkBuddy 从零到精通教程</h2>
+      <p>依官方文档整理，五阶递进。讲透界面布局、三种工作模式、专家/技能/连接器、权限安全、提示词心法与实战案例。</p>
+      <div class="meta">单文件 HTML · 可离线打开 · 带目录导航</div>
+    </a>
+
+    <a class="card" href="八字排盘命理网站.html">
+      <span class="tag">实战 · 命理网站</span>
+      <span class="arrow">→</span>
+      <h2>八字排盘命理网站</h2>
+      <p>输入生辰即可排出四柱八字、五行、十神、神煞，并含大运流年与个人年运势。节气采用天文算法，精度到分钟级。</p>
+      <div class="meta">纯前端 · 真太阳时校正 · 12 时辰全量校验</div>
+    </a>
+  </div>
+
+  <div class="tips">
+    <b>怎么打开：</b>点上方卡片即可在本目录打开对应作品。若在 GitHub 网页上看到的是源代码，请先把文件下载到本地，再用浏览器双击打开——两个作品都是单文件，无需安装任何依赖。
+  </div>
+
+  <footer>
+    公开知识库 · 持续完善中<br>
+    命理相关内容仅供文化研究与娱乐参考，不作为人生决策依据。
+  </footer>
+</div>
+</body>
+</html>
