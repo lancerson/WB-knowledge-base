@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>常见问题 FAQ · WorkBuddy 学习知识库</title>
+<style>
+:root{
+  --paper:#f7f4ec;--card:#fffdf8;--ink:#2b2620;--ink2:#6b6257;
+  --gold:#b8913f;--red:#a83b2e;--line:#e4ddcd;--shadow:0 6px 24px rgba(90,70,40,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:"PingFang SC","Microsoft YaHei",-apple-system,sans-serif;
+  background:var(--paper);color:var(--ink);line-height:1.8;
+  min-height:100vh;padding:48px 20px;
+  background-image:radial-gradient(#e6dfcd 1px,transparent 1px);background-size:22px 22px;
+}
+.wrap{max-width:900px;margin:0 auto}
+header{text-align:center;margin-bottom:36px}
+.seal{
+  display:inline-block;border:2px solid var(--red);color:var(--red);
+  font-size:13px;letter-spacing:3px;padding:6px 14px;border-radius:4px;
+  transform:rotate(-3deg);margin-bottom:18px;font-weight:700;
+}
+h1{font-size:32px;letter-spacing:2px;margin-bottom:8px}
+.sub{color:var(--ink2);font-size:14px}
+.back{
+  display:inline-block;margin-top:16px;color:var(--gold);font-size:13px;
+  text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px;
+}
+.toc{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:18px 24px;margin-bottom:30px;font-size:13px;color:var(--ink2);
+}
+.toc b{color:var(--ink)}
+.toc a{color:var(--gold);text-decoration:none;margin-right:14px;line-height:2}
+.toc a:hover{text-decoration:underline}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:0;margin-bottom:14px;box-shadow:var(--shadow);overflow:hidden;
+}
+summary{
+  cursor:pointer;padding:16px 20px;font-size:15px;font-weight:600;
+  list-style:none;display:flex;align-items:center;gap:12px;
+}
+summary::-webkit-details-marker{display:none}
+summary::before{
+  content:"+";color:var(--red);font-size:20px;font-weight:400;
+  width:20px;text-align:center;flex-shrink:0;
+}
+details[open] summary::before{content:"−"}
+.qtag{
+  font-size:11px;padding:2px 9px;border:1px solid var(--gold);color:var(--gold);
+  border-radius:20px;font-weight:400;flex-shrink:0;
+}
+.ans{
+  padding:0 20px 18px 52px;font-size:14px;color:var(--ink2);
+  border-top:1px dashed var(--line);margin-top:0;
+}
+.ans p{margin-top:12px}
+.ans ol,.ans ul{margin-top:10px;padding-left:20px}
+.ans li{margin:6px 0}
+.ans b{color:var(--ink)}
+code{background:#efe9db;padding:2px 6px;border-radius:4px;font-size:12px;color:var(--red)}
+.box{
+  background:#f3ede0;border-left:3px solid var(--gold);
+  padding:10px 14px;border-radius:0 8px 8px 0;margin-top:12px;
+}
+.box.red{background:#f9ebe8;border-left-color:var(--red)}
+footer{text-align:center;margin-top:48px;color:var(--ink2);font-size:12px;line-height:1.9}
+@media(max-width:600px){
+  h1{font-size:26px}
+  .ans{padding-left:20px}
+  summary{font-size:14px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="seal">FAQ</div>
+    <h1>常见问题与踩坑记录</h1>
+    <div class="sub">都是真实遇到的问题，不是泛泛的教程</div>
+    <a class="back" href="index.html">← 返回知识库首页</a>
+  </header>
+
+  <div class="toc">
+    <b>快速跳转：</b><br>
+    <a href="#q1">技能怎么用</a>
+    <a href="#q2">连接器授权</a>
+    <a href="#q3">传文件到 GitHub</a>
+    <a href="#q4">README 乱码</a>
+    <a href="#q5">浏览器控制</a>
+    <a href="#q6">Chrome 优化</a>
+    <a href="#q7">知识库登录</a>
+    <a href="#q8">八字真太阳时</a>
+  </div>
+
+  <details id="q1">
+    <summary>装了很多技能，到底怎么用？要手动调出来吗？<span class="qtag">技能</span></summary>
+    <div class="ans">
+      <p><b>不用手动调。</b>技能是给我看的"操作手册"，装了之后藏在幕后，你用大白话说需求，我自己判断该用哪个、自己加载。</p>
+      <ol>
+        <li>说「帮我把这份数据做成表格」→ 我自动用 Excel 技能</li>
+        <li>说「帮我分析一下贵州茅台」→ 我自动用股票分析技能</li>
+        <li>说「帮我操作网页」→ 我自动用浏览器技能</li>
+      </ol>
+      <div class="box">只有两种情况要手动指定：① 你想强制用某个技能，输入 <code>/技能名</code>（比如 <code>/xlsx</code>）；② 需求模糊怕我选错，直接点名「用 XX 技能」。</div>
+      <p>你之前的困惑不是"不会调技能"，而是还没真正把需求说出口——技能不会像软件那样弹窗告诉你"我启动了"。</p>
+    </div>
+  </details>
+
+  <details id="q2">
+    <summary>连接器（如 GitHub）授权了，为什么还是建不了仓库、读不到私有仓库？<span class="qtag">连接器</span></summary>
+    <div class="ans">
+      <p>这是<strong>权限范围</strong>问题，不是授权失效，也不是你操作错了。实测结论：</p>
+      <ul>
+        <li>连接器的账号信息能读到（<code>get_me</code> 成功）</li>
+        <li>但读私有仓库一律 <b>404</b>——它的凭据看不到私有仓库</li>
+        <li>建仓库、写文件返回 <b>403 Resource not accessible by integration</b>——集成权限不足，<b>只读不写</b></li>
+      </ul>
+      <div class="box red"><b>解法：</b>要让我能读到，把仓库建成<b>公开（Public）</b>——公开仓库我实测能直接读到并验证内容。要我写入文件，目前做不到，只能你在网页拖拽上传。</div>
+      <p>另外提醒：GitHub 授权页面会沿用浏览器里已登录的账号。想换账号，先在 github.com 退出旧账号，再用新账号登录，然后回 WorkBuddy 重新授权。</p>
+    </div>
+  </details>
+
+  <details id="q3">
+    <summary>中文版 GitHub 怎么上传文件？找不到入口，看到 404 怎么办？<span class="qtag">GitHub</span></summary>
+    <div class="ans">
+      <p>先分清两个地方：</p>
+      <ul>
+        <li><b>404 页面</b>：多半是没登录，或仓库是私有的——右上角头像确认是不是你的账号</li>
+        <li><b>上传入口</b>：进仓库后，新空仓库的中间浅蓝区域有「<b>上传现有文件</b>」蓝字，点它；或者点绿色 Code 按钮左边的「<b>添加文件 → 上传文件</b>」</li>
+      </ul>
+      <ol>
+        <li>点「选择文件」，按住 <code>Ctrl</code> 多选要传的文件</li>
+        <li>等文件出现在列表里</li>
+        <li>拉到页面最底，点绿色的「<b>提交更改</b>」——不点这步文件不会进仓库</li>
+      </ol>
+      <div class="box">提示：GitHub 右上角那个点头像弹出的菜单（简介、存储库、设定…）不是上传入口，点页面空白处关掉它。</div>
+    </div>
+  </details>
+
+  <details id="q4">
+    <summary>README 里显示一大堆 HTML 源码，怎么修？<span class="qtag">GitHub</span></summary>
+    <div class="ans">
+      <p>原因：编辑 README 时把整个 HTML 文件的内容粘贴进去了。README 只认 Markdown 格式。</p>
+      <ol>
+        <li>在 README 区域右上角点<b>铅笔图标</b></li>
+        <li><code>Ctrl + A</code> 全选，<code>Delete</code> 删光</li>
+        <li>贴入干净的 Markdown 说明（本项目 <code>README.md</code> 就是现成的模板）</li>
+        <li>拉到底点「提交更改」</li>
+      </ol>
+      <p>顺带说明：在 GitHub 网页上点开 <code>.html</code> 文件<b>只会看到源代码</b>，这是正常的——要先下载到本地，用浏览器双击打开才看得到效果。</p>
+    </div>
+  </details>
+
+  <details id="q5">
+    <summary>浏览器控制怎么配？内置浏览器和自己的 Chrome 怎么选？<span class="qtag">浏览器</span></summary>
+    <div class="ans">
+      <p><b>最省事：内置浏览器（workbuddy-browser-use），零安装。</b>你不用记任何命令，直接说「用内置浏览器打开 XX，把内容抓下来」，我来操作。它支持标签页导航、读页面、点击输入、截图。</p>
+      <p><b>想复用自己已登录的 Chrome：</b></p>
+      <ol>
+        <li>打开 WorkBuddy <b>设置 → 智能体 → 浏览器操控</b></li>
+        <li>在 Chrome / Edge / QQ 那一行点<b>前往安装</b>，装好对应扩展并启用</li>
+        <li>之后说「用我的 Chrome 打开 XX」，就能用你的登录态</li>
+      </ol>
+      <div class="box">内置的够用就别折腾。另一个 <code>browser-act-local</code> 技能依赖 BrowserAct CLI（要 Python 3.12 隔离环境），配置更复杂，日常用不到。安全底线：未经你明确授权，不会下单、发布或提交重要表单，也不会碰 Cookie 密码。</div>
+    </div>
+  </details>
+
+  <details id="q6">
+    <summary>Chrome 优化做了什么？版本要不要更新？<span class="qtag">电脑</span></summary>
+    <div class="ans">
+      <p><b>版本不用手动更新。</b>当时的 158.0.8127.37 正是官方最新稳定版，且没有组策略锁版本，Chrome 会自己保持最新。</p>
+      <p>按这台机器配置（老 Xeon、内存偏紧、C 盘空间少、有 RTX 2060 独显）做的优化：</p>
+      <ul>
+        <li>清理纯缓存 <b>139.7 MB</b>（只清 Cache / Code Cache / GPUCache，<b>没碰 Cookie、历史、密码</b>，登录状态全保留）</li>
+        <li>开启内存节省程序，进程占用从 <b>789 MB 降到 571 MB</b></li>
+        <li><b>保留硬件加速</b>——有独显就让 GPU 分担弱 CPU，不能关</li>
+        <li>后台运行本来就是关的，扩展为零，不用动</li>
+      </ul>
+      <div class="box">配置改前备份在 <code>Preferences.bak-workbuddy</code>，不对劲可以还原。若觉得标签页切回来重载太频繁，把省内存级别调低一档。</div>
+    </div>
+  </details>
+
+  <details id="q7">
+    <summary>资料库和 GitHub 仓库是一回事吗？怎么登录知识库？<span class="qtag">知识库</span></summary>
+    <div class="ans">
+      <p><b>完全是两个独立的地方，内容不同步</b>——这是最容易混的点：</p>
+      <ul>
+        <li><b>WorkBuddy 资料库</b>：跟客户端同一账号，<b>不用单独登录</b>，左侧栏点「资料库」直接进。让我搜索、引用资料最顺手。</li>
+        <li><b>GitHub 仓库</b>：要单独登录 github.com，用来存放和分享文件。</li>
+      </ul>
+      <div class="box red"><b>注意：</b>资料库里曾有一份旧版教程 <code>WorkBuddy零基础学习教程.md</code>，和新版 <code>WorkBuddy从零到精通教程.html</code> 内容不同。目前资料库工具没有删除接口，这份旧版需要你在左侧栏资料库里手动删掉，避免以后混淆。</div>
+    </div>
+  </details>
+
+  <details id="q8">
+    <summary>八字网站怎么算的？真太阳时的经度怎么填？<span class="qtag">八字</span></summary>
+    <div class="ans">
+      <p>网站是<b>真算</b>的，不是随机生成。排盘规则：</p>
+      <ul>
+        <li>年柱以<b>立春</b>分界（不是元旦也不是春节）</li>
+        <li>月柱按十二节交接 + 五虎遁</li>
+        <li>日柱按六十甲子推算</li>
+        <li>时柱用五鼠遁</li>
+        <li>节气用天文算法（太阳视黄经 + 牛顿迭代），精度到分钟级</li>
+      </ul>
+      <p><b>经度怎么填：</b>填出生地的经度即可，比如广东蕉岭南洋排约 <code>116.33</code>（东经）。经度每差 1° 才影响 4 分钟，几十米的定位误差可以忽略。不填也能算，只是按北京时间。</p>
+      <div class="box">命理属传统文化与民俗，仅供文化研究与娱乐参考，不作为人生决策依据。</div>
+    </div>
+  </details>
+
+  <footer>
+    公开知识库 · 持续完善中<br>
+    遇到问题随时回来补充，这份清单会一直长下去。
+  </footer>
+</div>
+</body>
+</html>

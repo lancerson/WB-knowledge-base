@@ -35,15 +35,18 @@ h1{font-size:34px;letter-spacing:2px;margin-bottom:10px}
 .card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(90,70,40,.16)}
 .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--gold)}
 .card:nth-child(2)::before{background:var(--red)}
+.card:nth-child(3)::before{background:#5f8a6a}
 .tag{
   display:inline-block;font-size:11px;letter-spacing:1px;padding:3px 10px;
   border:1px solid var(--gold);color:var(--gold);border-radius:20px;margin-bottom:14px;
 }
 .card:nth-child(2) .tag{border-color:var(--red);color:var(--red)}
+.card:nth-child(3) .tag{border-color:#5f8a6a;color:#5f8a6a}
 .card h2{font-size:21px;margin-bottom:12px}
 .card p{color:var(--ink2);font-size:14px;margin-bottom:18px}
 .meta{font-size:12px;color:var(--gold);font-weight:600}
 .card:nth-child(2) .meta{color:var(--red)}
+.card:nth-child(3) .meta{color:#5f8a6a}
 .arrow{float:right;font-size:20px;transition:transform .2s}
 .card:hover .arrow{transform:translateX(5px)}
 footer{text-align:center;margin-top:52px;color:var(--ink2);font-size:12px;line-height:1.9}
@@ -78,6 +81,14 @@ code{background:#efe9db;padding:2px 6px;border-radius:4px;font-size:12px}
       <h2>八字排盘命理网站</h2>
       <p>输入生辰即可排出四柱八字、五行、十神、神煞，并含大运流年与个人年运势。节气采用天文算法，精度到分钟级。</p>
       <div class="meta">纯前端 · 真太阳时校正 · 12 时辰全量校验</div>
+    </a>
+
+    <a class="card" href="常见问题FAQ.html">
+      <span class="tag">笔记 · 踩坑记录</span>
+      <span class="arrow">→</span>
+      <h2>常见问题 FAQ</h2>
+      <p>把学习过程中真实遇到的问题整理成问答：技能怎么用、连接器权限、GitHub 上传、浏览器控制、Chrome 优化、真太阳时等。</p>
+      <div class="meta">8 个真实问题 · 可展开阅读 · 持续补充</div>
     </a>
   </div>
 
