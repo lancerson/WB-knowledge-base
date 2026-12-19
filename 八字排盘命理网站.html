@@ -183,20 +183,6 @@ details.help div{padding:8px 2px;line-height:1.8}
   .pillar .gan,.pillar .zhi{font-size:27px}
   .pr-cell{font-size:10px}
 }
-/* ===== 罗盘风水常识板块 ===== */
-.lp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:11px}
-.lp-card{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:14px 15px}
-.lp-card h4{margin:0 0 8px;font-size:13.5px;color:var(--red);display:flex;align-items:center;gap:7px}
-.lp-card h4 i{width:21px;height:21px;border-radius:6px;background:#f7e7e4;display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-style:normal;color:var(--red)}
-.lp-card p{margin:0;font-size:12.5px;color:var(--ink2);line-height:1.8}
-.lp-card p+p{margin-top:7px}
-.lp-mountain{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:8px}
-.lp-m{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px 10px;text-align:center}
-.lp-m .dir{font-size:10.5px;color:var(--ink3);letter-spacing:.08em}
-.lp-m .shan{font-size:14.5px;font-weight:600;font-family:"Songti SC",serif;color:var(--ink);margin:3px 0}
-.lp-m .deg{font-size:10px;color:var(--ink3)}
-.lp-m .core{color:var(--red);font-weight:700}
-.lp-src{font-size:11px;color:var(--ink3);line-height:1.9;margin-top:10px}
 </style>
 </head>
 <body>
@@ -296,106 +282,6 @@ details.help div{padding:8px 2px;line-height:1.8}
   </div>
 
   <div id="result"></div>
-
-
-  <div class="card" id="luopan">
-    <h2 class="form-title"><span class="bar"></span>罗盘风水常识 · 时空互补</h2>
-    <div class="info-box" style="margin-bottom:2px">
-      <h4>◈ 八字与风水：一Time一Space</h4>
-      <p style="margin:0;font-size:13px;color:var(--ink2);line-height:1.85">
-        八字以出生年月日时定命，是<strong>时间</strong>之学；风水以居处、坟茔的方位定气，是<strong>空间</strong>之学。
-        二者同根于阴阳五行、八卦九宫：八字推日主旺衰而取喜用，风水借罗盘格定方位而辨砂水。
-        命理示人以「何时」，地理示人以「何处」，合参即为传统文化中「时空互参」的完整框架。
-      </p>
-    </div>
-
-    <div class="rsec"><h3>从司南到罗经</h3><div class="lp-grid">
-      <div class="lp-card"><h4><i>源</i>源流</h4>
-        <p>罗盘的前身是指南针，再往前可追到汉代司南。王充《论衡·是应篇》记：「司南之杓，投之于地，其柢指南。」</p>
-        <p>北宋沈括《梦溪笔谈》载：「方家以磁石磨针锋，则能指南，然常微偏东，不全南也。」这是世界上关于<b>磁偏角</b>的最早文字记录，比欧洲同类记载早约四百年。宋人用指南针航海，堪舆家用它定宅，盘面刻度越叠越多，指南针遂长成罗盘。</p>
-      </div>
-      <div class="lp-card"><h4><i>名</i>得名</h4>
-        <p>罗盘雅称「罗经」，通行说法是取「包罗万象、经天纬地」之意——阴阳、八卦、干支、节气，一整套体系都装进这一面盘，故曰「经」。</p>
-        <p>普通指南针只给一个方向；罗盘给的是一整套方位体系。这是两者最根本的分别。</p>
-      </div>
-      <div class="lp-card"><h4><i>构</i>结构三件</h4>
-        <p><b>天池</b>（海底）：盘中圆池，内有磁针，是全盘唯一的针。使用时须使磁针指北端与海底线重合，盘上刻度才各归其位。</p>
-        <p><b>内盘</b>：紧邻天池、可转动的圆盘。面上同心圆每圈叫「一层」，各层格数不同（少则八格，多则三百八十四格），各派把本派理论刻上去，故罗盘被称作「中国术数的大百科全书」。</p>
-        <p><b>外盘</b>：方形托盘，四边中点小孔穿红线成「天心十道」，须相互垂直；新盘使用前先校准。</p>
-      </div>
-    </div></div>
-
-    <div class="rsec"><h3>二十四山 · 八方定位</h3>
-      <div class="lp-mountain">
-        <div class="lp-m"><div class="dir">北</div><div class="shan">壬 <span class="core">子</span> 癸</div><div class="deg">337.5°–22.5°</div></div>
-        <div class="lp-m"><div class="dir">东北</div><div class="shan">丑 <span class="core">艮</span> 寅</div><div class="deg">22.5°–67.5°</div></div>
-        <div class="lp-m"><div class="dir">东</div><div class="shan">甲 <span class="core">卯</span> 乙</div><div class="deg">67.5°–112.5°</div></div>
-        <div class="lp-m"><div class="dir">东南</div><div class="shan">辰 <span class="core">巽</span> 巳</div><div class="deg">112.5°–157.5°</div></div>
-        <div class="lp-m"><div class="dir">南</div><div class="shan">丙 <span class="core">午</span> 丁</div><div class="deg">157.5°–202.5°</div></div>
-        <div class="lp-m"><div class="dir">西南</div><div class="shan">未 <span class="core">坤</span> 申</div><div class="deg">202.5°–247.5°</div></div>
-        <div class="lp-m"><div class="dir">西</div><div class="shan">庚 <span class="core">酉</span> 辛</div><div class="deg">247.5°–292.5°</div></div>
-        <div class="lp-m"><div class="dir">西北</div><div class="shan">戌 <span class="core">乾</span> 亥</div><div class="deg">292.5°–337.5°</div></div>
-      </div>
-      <div class="info-box" style="margin-top:12px">
-        <ul style="font-size:12.5px">
-          <li>360° ÷ 24 = <b>15° 一山</b>。二十四山 = 八天干（甲、乙、丙、丁、庚、辛、壬、癸；戊己归中央不用）＋ 十二地支 ＋ 乾、坤、艮、巽四卦。</li>
-          <li>八大方位各占 45°，每方分三山，正中那山为该方之主（正北子、正东卯、正南午、正西酉）。</li>
-          <li><b>坐与向恒差 180°</b>：向落午山则坐子山，向落巽山则坐乾山。手机指南针只读到度数时，可按上表换算山名。</li>
-          <li>二十四山多刻在近天池的内圈，字按顺时针排列。无论哪门哪派，中间必有一层是二十四山。</li>
-        </ul>
-      </div>
-    </div></div>
-
-    <div class="rsec"><h3>三盘三针 · 立向、消砂、纳水</h3><div class="lp-grid">
-      <div class="lp-card"><h4><i>地</i>地盘正针 · 立向</h4>
-        <p>在最内层的二十四山，用来定坐向。阳宅的太极点在宅中，阴宅在坟顶中央，于此处置罗盘测四面八方。</p>
-        <p>这是读盘的第一层基础，三合、三元各派共用。</p>
-      </div>
-      <div class="lp-card"><h4><i>人</i>人盘中针 · 消砂</h4>
-        <p>比地盘二十四山<b>逆时针错开约 7.5°</b>（半格），又称「赖盘」。用来看穴场周边的山峰、楼宇、树木、墙堆、塔、烟囱等「砂」，依其所在宫位五行配合坐山五行推断吉凶。</p>
-      </div>
-      <div class="lp-card"><h4><i>天</i>天盘缝针 · 纳水</h4>
-        <p>比地盘<b>顺时针错开约 7.5°</b>。用来看水的来去或路的走向——河、溪、池、井、厕所（浊水）、养鱼（动水）、门窗（动水）、路或平地（虚水）等。</p>
-        <p>若放水，须在天盘缝针的宫位上放，而非地盘。</p>
-      </div>
-    </div></div>
-
-    <div class="rsec"><h3>盘型与流派</h3><div class="lp-grid">
-      <div class="lp-card"><h4><i>盘</i>三种盘</h4>
-        <p><b>三合盘</b>（杨公盘）：有三层二十四山——地盘正针、人盘中针、天盘缝针，行三合派理法，重龙、砂、水、向配合。</p>
-        <p><b>三元盘</b>（蒋盘）：相传出自明末清初蒋大鸿，盘上有先天、后天八卦与六十四卦圈层，通常只保留一层二十四山，多为玄空一派使用。</p>
-        <p><b>综合盘</b>：把三合的三针与三元的易卦收在同一面，古称「徽易同参盘」，层数最多、字最小，但泛用性最高。</p>
-      </div>
-      <div class="lp-card"><h4><i>形</i>形势派（峦头）</h4>
-        <p>看山川形势，功夫在腿和眼——<b>觅龙、察砂、点穴、观水</b>。理论源头可追到晋代郭璞《葬书》「葬乘生气」。</p>
-        <p>唐末杨筠松（号救贫先生，834–906）为祖师，《撼龙经》《疑龙经》专言山龙脉络形势。后世称江西派。</p>
-      </div>
-      <div class="lp-card"><h4><i>理</i>理气派</h4>
-        <p>靠八卦、九宫、五行、阴阳、干支、易卦定方位吉凶，功夫落在手里这面罗盘上。下分三合、玄空（三元）、八宅、翻卦等。</p>
-        <p>清代蒋大鸿、沈竹礽、张心言等立玄空一系，主「三元九运」，分玄空飞星与玄空大卦两派。</p>
-      </div>
-    </div>
-    <div class="info-box" style="margin-top:12px">
-      <h4>◈ 体用关系：不可偏废</h4>
-      <p style="margin:0;font-size:12.5px;color:var(--ink2);line-height:1.85">
-        清代姚廷銮：「峦头为体，理气为用。盖峦头犹人肢，五官具而成厥形，理气如有耳目，则有聪明之德。故峦头理气缺一不可。」
-        明代《人子须知》亦云：「形势审于未穴之先，先天之本体也；方位察于倒杖之后，后天之妙用也。」
-        即便形势派祖师杨筠松亦著理气经典《天玉经》，玄空祖师蒋大鸿也主张形势为重——两派并非对立。
-      </p>
-    </div>
-    </div>
-
-    <div class="rsec"><h3>实操要点</h3><div class="tip-list">
-      <div class="tip-item info"><b>先校准，再读数</b>测量点附近避开手机、钥匙、电器等金属与磁场干扰；身体中正，双手平稳托盘，先做水平校正与磁针校准。</div>
-      <div class="tip-item warn"><b>读数压线怎么办</b>落在两山交界附近时，先换位置重测、再换时段重测（避开用电高峰）、有第二面盘则交叉验证。三关都过了仍稳定压线，才去翻各家「兼向、骑线、空亡」的处理原则。顺序颠倒，往往是在不存在的问题上耗时间。</div>
-      <div class="tip-item info"><b>新手先认一层</b>先把二十四山与地盘正针认熟即可。七十二龙、百二十分金、二十八宿等圈层多服务于阴宅龙砂水穴判断，阳宅入门阶段基本用不到。</div>
-      <div class="tip-item warn"><b>图案不能代替实体盘</b>罗盘挂图、印刷品可用来认字、熟悉层次排列，但给不了角度。工具与教材是两件事。</div>
-    </div></div>
-
-    <div class="note" style="font-size:11.5px">
-      <b>资料出处</b>：科普中国「罗盘」条目、维基百科「风水」条目、抖音百科「风水罗盘」、360百科「罗盘」、道可易「风水罗盘：二十四山、三针与使用方法」、OPEN Design「风水罗盘怎么看」、Tradiculture「风水罗盘怎么看才准」。所引古籍（《论衡》《梦溪笔谈》《葬书》《撼龙经》《疑龙经》《天玉经》《人子须知》等）为传统文献名，具体文句据上述资料转引，未逐字校勘原典，标此待核。
-    </div>
-  </div>
 
   <p class="disclaimer">
     命理为中华传统文化与民俗之一种，本工具依据子平八字理论编写，仅供文化研究与娱乐参考。<br>
